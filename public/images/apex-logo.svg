@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 64" width="330" height="64" role="img" aria-label="Apex Custom Furniture">
+  <defs>
+    <linearGradient id="apexg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFB703"/>
+      <stop offset="0.55" stop-color="#FF6B2C"/>
+      <stop offset="1" stop-color="#FF4D6D"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(0 8) scale(1.1667)">
+    <rect width="48" height="48" rx="13" fill="url(#apexg)"/>
+    <path d="M11.5 38 24 9.5 36.5 38" fill="none" stroke="#FFFFFF" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M16 28.5h16" fill="none" stroke="#1B1646" stroke-width="4.6" stroke-linecap="round"/>
+  </g>
+  <text x="72" y="36" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30" font-weight="800" letter-spacing="1" fill="#1B1646">APEX</text>
+  <text x="72" y="54" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" letter-spacing="1.6" fill="#FF6B2C">CUSTOM FURNITURE &amp; INTERIORS</text>
+</svg>
